@@ -42,10 +42,3 @@ If you're looking to hire a professional, disciplined and hardworking Frontend d
   <img src="https://skillicons.dev/icons?i=git" height="30" alt="git logo"  />
 </div>
 <br/>
-
-
-
- Beyond coding, I enjoy reading and have been into books about technology and life management lately. I’m also experimenting with Notion to bring more structure and better documentation to my daily routine, habits, and thoughts.
-
-
-   
